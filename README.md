@@ -40,7 +40,7 @@ Per-class AUC: No DR 0.985, Mild 0.927, Moderate 0.910, Severe 0.830, Proliferat
 
 ## Run it
 
-Train (Google Colab, free T4 GPU): open the training notebook and run all cells; it saves `best_dr_model.pth` and `results.json`.
+Train (Google Colab, free T4 GPU): open `diabetic_retinopathy_training.ipynb` and run all cells (it downloads APTOS 2019 with kagglehub); it saves `best_dr_model.pth` and `results.json`.
 
 Demo locally:
 
